@@ -12,8 +12,8 @@ noBtn.addEventListener("mouseover", () => {
 yesBtn.addEventListener("click", () => {
   document.body.innerHTML = `
     <h1 style="text-align:center;color:#ff4d6d;">
-      YAY!!! 💖💖💖<br>
-      Happy Valentine’s Day! 🌹
+      No darval zodoh bsin kkk!!! 💖💖💖<br>
+      Zunduu zunduu ih hairtai shv! 🌹
     </h1>
   `;
 });
